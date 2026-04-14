@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">AutoCompleteDemo</string>
+
+    <string-array name="countries_array">
+        <item>Polska</item>
+        <item>Niemcy</item>
+        <item>Czechy</item>
+        <item>Słowacja</item>
+        <item>Francja</item>
+        <item>Hiszpania</item>
+        <item>Włochy</item>
+        <item>Wielka Brytania</item>
+    </string-array>
+
+    <string-array name="names_array">
+        <item>Jan</item>
+        <item>Piotr</item>
+        <item>Krzysztof</item>
+        <item>Marek</item>
+        <item>Tomasz</item>
+        <item>Anna</item>
+        <item>Katarzyna</item>
+        <item>Magdalena</item>
+        <item>Agnieszka</item>
+        <item>Joanna</item>
+        <item>Paweł</item>
+        <item>Łukasz</item>
+        <item>Monika</item>
+        <item>Karolina</item>
+        <item>Dominika</item>
+    </string-array>
+
+</resources>
